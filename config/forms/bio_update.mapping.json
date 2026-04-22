@@ -1,0 +1,17 @@
+{
+  "formType": "bio_update",
+  "version": "2026-04-22",
+  "mappings": [
+    { "sourceField": "Full Name", "canonicalField": "providerFullName", "status": "provisional", "notes": "Split when possible", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "NPI Number", "canonicalField": "npiNumber", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "Email", "canonicalField": "email", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "Bio Updates", "canonicalField": "bioUpdates", "status": "provisional", "notes": "High-priority delta source", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "Do you have a bio on your uchealth.com profile and are requesting changes?", "canonicalField": "hasExistingBioRequest", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "Describe your approach to care and any areas in which you specialize. Why did you decide to focus your career in this area(s)?", "canonicalField": "whyPhilosophyofCare", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "Are you involved in clinical trials, and if so, how do you feel this impacts patient care and outcomes?", "canonicalField": "clinicalTrialInvolvementImpact", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "Briefly describe any awards or significant accomplishments that you feel are important for patients to know?", "canonicalField": "awardsOrAccomplishments", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "What do patients most appreciate about your approach?", "canonicalField": "whatPatientsAppreciate", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "What is your current area of research? Why is it important to our patients or to referring physicians?", "canonicalField": "whyResearchTopic", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "Preferred Pronouns", "canonicalField": "preferredPronouns", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" }
+  ]
+}

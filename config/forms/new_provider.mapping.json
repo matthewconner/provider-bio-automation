@@ -1,0 +1,32 @@
+{
+  "formType": "new_provider",
+  "version": "2026-04-22",
+  "mappings": [
+    { "sourceField": "Full Name", "canonicalField": "providerFullName", "status": "provisional", "notes": "Split into structured name when possible", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "NPI Number", "canonicalField": "npiNumber", "status": "provisional", "notes": "Validate 10 digits", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "Email", "canonicalField": "email", "status": "provisional", "notes": "Provider contact email", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "Clinical Department/Affiliation", "canonicalField": "clinicalDepartmentAffiliation", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "If other, what clinical department will you be working in?", "canonicalField": "clinicalDepartmentAffiliationOther", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "Practices", "canonicalField": "healthcarePracticeSpecialty", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "If other, please specify?", "canonicalField": "healthcarePracticeSpecialtyOther", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "Practice Locations", "canonicalField": "practiceLocations", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "Can a patient schedule an appointment with you?", "canonicalField": "newPatientCapacity", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "Preferred Pronouns", "canonicalField": "preferredPronouns", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "Please specify whether you exclusively see patients within this subspecialty area, or if you see patients with all concerns in your specialty area", "canonicalField": "scopeOfCareClarifier", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "Areas of Specialization", "canonicalField": "areasOfSpecialization", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "What made you want to become a doctor or advanced practice provider?", "canonicalField": "motivationForCareer", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "Describe your philosophy of care and any areas in which you specialize. Why did you decide to focus your career in this area(s)?", "canonicalField": "whyPhilosophyofCare", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "Are you involved in clinical trials, and how do you feel this impacts patient care? Briefly describe.", "canonicalField": "clinicalTrialInvolvementImpact", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "Do you hold any awards or significant accomplishments that you feel are important for patients to know? Briefly describe.", "canonicalField": "awardsOrAccomplishments", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "What is your current research topic? Why is it important to our patients or to referring physicians?", "canonicalField": "whyResearchTopic", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "Is there anything that differentiates you from other providers within your specialty? (Think first / best / only characteristics.)", "canonicalField": "specialtyPeerDifferentiators", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "With what other clinical teams (besides your hiring department) will you be working?", "canonicalField": "multidisciplinaryTeamSupport", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "What is/are the key messages that we need to communicate to referring physicians about you? About your department? Please briefly describe each.", "canonicalField": "keyMessages", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "What types of physicians/specialists would typically refer to you?", "canonicalField": "referralRelationships", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "Are you fluent in any other languages, besides English?", "canonicalField": "nonEnglishLanguageFluency", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "What do you love most about being in healthcare? What is your favorite part of your job?", "canonicalField": "favoriteHealthcareJobAspects", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "What type of experience do you provide to your patients?", "canonicalField": "patientExperience", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "What does In Science Lives Hope mean to you?", "canonicalField": "inScienceLivesHope", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" },
+    { "sourceField": "What do you enjoy doing outside of work that you would be willing to share with prospective patients? (Fun/unique facts, hobbies, etc.)", "canonicalField": "funFacts", "status": "provisional", "notes": "", "lastReviewedAt": "2026-04-22" }
+  ]
+}
